@@ -1,0 +1,23 @@
+{
+	"servers": {
+		"my-mcp-server-146fcae3": {
+			"type": "stdio",
+			"command": "docker",
+			"args": [
+				"mcp",
+				"gateway",
+				"run"
+			]
+		},
+		"my-mcp-server-32cf2d02": {
+			"type": "stdio",
+			"command": "docker",
+			"args": [
+				"mcp",
+				"gateway",
+				"run"
+			]
+		}
+	},
+	"inputs": []
+}
